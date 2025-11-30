@@ -1,0 +1,35 @@
+# Live Trading System Requirements
+# Install with: pip install -r requirements.txt
+
+# Core Data Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Technical Analysis
+ta>=0.10.0
+
+# Binance API Integration
+python-binance>=1.0.16
+
+# Web Requests and Real-time Data
+requests>=2.31.0
+websocket-client>=1.6.0
+
+# Configuration Management
+python-dotenv>=1.0.0
+
+# Async Programming
+aiohttp>=3.8.0
+
+# Monitoring and System Info
+psutil>=5.9.0
+
+# Optional: Database support (SQLite is built-in)
+# sqlalchemy>=2.0.0  # Uncomment if you need advanced database features
+
+# Optional: Enhanced logging
+# loguru>=0.7.0      # Uncomment if you need advanced logging
+
+# Optional: Testing framework
+# pytest>=7.4.0      # Uncomment for development
+# pytest-asyncio>=0.21.0
